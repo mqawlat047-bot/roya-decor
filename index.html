@@ -3,217 +3,160 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>الرؤية للديكورات والدهانات الحديثة بالرياض | حي الياسمين</title>
-  <meta name="description" content="مؤسسة الرؤية للديكورات والدهانات الحديثة في الرياض وحي الياسمين. تنفيذ دهانات داخلية وخارجية، ديكورات بديل الخشب والحجر، جبس بورد، وتشطيبات فاخرة. تواصل: 0503061542" />
-  <meta name="keywords" content="دهانات الرياض, ديكورات الرياض, معلم دهانات حي الياسمين, بديل الخشب الرياض, دهانات داخلية وخارجية, جبس بورد الرياض, الرؤية للديكورات" />
-  <meta name="robots" content="index, follow" />
-  <link rel="icon" href="images/logo.png" type="image/png" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "الرؤية للديكورات والدهانات الحديثة",
-    "alternateName": "Alroya Decor & Paints",
-    "url": "https://github.io",
-    "logo": "https://github.io",
-    "telephone": "+966503061542",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "حي الياسمين",
-      "addressLocality": "الرياض",
-      "addressCountry": "SA"
-    },
-    "areaServed": "الرياض",
-    "priceRange": "$$"
-  }
-  </script>
-
+  <title>الرؤية للديكورات والدهانات | حي الياسمين</title>
+  <meta name="description" content="مؤسسة الرؤية للديكورات والدهانات في الرياض. دهانات داخلية وخارجية، بديل الخشب والحجر، وجبس بورد. تواصل: 0503061542" />
+  <link rel="icon" href="logo.png" type="image/png" />
   <link href="https://googleapis.com" rel="stylesheet">
   <style>
-    :root {
-      --primary: #1a1a1a;
-      --gold: #c59d5f;
-      --gold-dark: #a67c3d;
-      --bg-light: #f9f8f6;
-      --white: #ffffff;
-      --whatsapp: #25d366;
-    }
+    :root { --primary: #1a1a1a; --gold: #c59d5f; --gold-dark: #a67c3d; --bg: #f9f8f6; --wa: #25d366; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
-    body { background-color: var(--bg-light); color: #333; line-height: 1.7; }
-    header { background: var(--white); box-shadow: 0 2px 15px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 1000; padding: 10px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    body { background: var(--bg); color: #333; line-height: 1.7; }
+    header { background: #fff; box-shadow: 0 2px 15px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 99; padding: 10px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
     .logo-box { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--primary); }
-    .logo-box img { height: 65px; width: auto; object-fit: contain; }
-    .logo-title h1 { font-size: 1.15rem; font-weight: 800; color: var(--primary); }
+    .logo-box img { height: 65px; width: auto; }
+    .logo-title h1 { font-size: 1.15rem; font-weight: 800; }
     .logo-title span { font-size: 0.85rem; color: var(--gold-dark); font-weight: 600; }
     nav { display: flex; gap: 18px; flex-wrap: wrap; }
-    nav a { text-decoration: none; color: var(--primary); font-weight: 700; font-size: 0.95rem; transition: 0.3s; }
-    nav a:hover { color: var(--gold); }
+    nav a { text-decoration: none; color: var(--primary); font-weight: 700; }
     .top-cta { display: flex; gap: 10px; }
-    .btn-call, .btn-wa { padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.9rem; color: #fff; }
+    .btn-call, .btn-wa { padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: 700; color: #fff; }
     .btn-call { background: var(--gold); }
-    .btn-wa { background: var(--whatsapp); }
-    .hero { background: linear-gradient(rgba(20, 20, 20, 0.78), rgba(20, 20, 20, 0.78)), url('images/paints/05-completed/1.webp') center/cover no-repeat; color: var(--white); text-align: center; padding: 80px 5%; }
-    .hero h2 { font-size: 2rem; font-weight: 800; color: var(--gold); margin-bottom: 15px; }
-    .hero p { max-width: 750px; margin: 0 auto 25px; font-size: 1.05rem; color: #eee; }
+    .btn-wa { background: var(--wa); }
+    .hero { background: linear-gradient(rgba(20,20,20,0.78), rgba(20,20,20,0.78)), url('2. pics/paints/05-completed/1.webp') center/cover no-repeat; color: #fff; text-align: center; padding: 80px 5%; }
+    .hero h2 { font-size: 2rem; color: var(--gold); margin-bottom: 15px; }
     .section { padding: 50px 5%; max-width: 1300px; margin: auto; }
     .section-header { text-align: center; margin-bottom: 35px; }
-    .section-header h2 { font-size: 1.8rem; color: var(--primary); font-weight: 800; position: relative; display: inline-block; padding-bottom: 10px; }
-    .section-header h2::after { content: ''; position: absolute; bottom: 0; right: 25%; width: 50%; height: 3px; background: var(--gold); }
-    .section-header p { color: #666; margin-top: 8px; font-size: 0.95rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 25px; }
-    .card { background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05); border-top: 4px solid var(--gold); display: flex; flex-direction: column; transition: transform 0.3s; }
-    .card:hover { transform: translateY(-5px); }
+    .section-header h2 { font-size: 1.8rem; border-bottom: 3px solid var(--gold); display: inline-block; padding-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05); border-top: 4px solid var(--gold); }
     .card img { width: 100%; height: 220px; object-fit: cover; }
-    .card-body { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
-    .card-body h3 { font-size: 1.2rem; color: var(--primary); margin-bottom: 10px; font-weight: 800; }
-    .card-body p { font-size: 0.92rem; color: #555; margin-bottom: 20px; flex-grow: 1; }
-    .card-actions { display: flex; gap: 8px; }
-    .btn-more { flex: 1; text-align: center; background: var(--primary); color: var(--white); padding: 9px 12px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.88rem; }
-    .btn-more:hover { background: var(--gold-dark); }
-    .btn-card-wa { background: var(--whatsapp); color: #fff; padding: 9px 14px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.88rem; }
-    footer { background: var(--primary); color: #ccc; text-align: center; padding: 40px 5% 20px; margin-top: 50px; }
-    footer h3 { color: var(--gold); margin-bottom: 10px; }
-    footer p { font-size: 0.9rem; margin-bottom: 8px; }
-    .copyright { border-top: 1px solid #333; padding-top: 15px; margin-top: 20px; font-size: 0.85rem; }
-    .floating-btns { position: fixed; bottom: 20px; left: 20px; display: flex; flex-direction: column; gap: 10px; z-index: 999; }
-    .floating-btns a { padding: 11px 18px; border-radius: 50px; color: #fff; text-decoration: none; font-weight: 700; box-shadow: 0 4px 12px rgba(0,0,0,0.2); font-size: 0.9rem; }
+    .card-body { padding: 20px; }
+    .card-actions { display: flex; gap: 8px; margin-top: 15px; }
+    .btn-more { flex: 1; text-align: center; background: var(--primary); color: #fff; padding: 9px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+    .btn-card-wa { background: var(--wa); color: #fff; padding: 9px 14px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+    footer { background: var(--primary); color: #ccc; text-align: center; padding: 35px 5%; margin-top: 40px; }
   </style>
 </head>
 <body>
   <header>
     <a href="index.html" class="logo-box">
-      <img src="images/logo.png" alt="شعار الرؤية للديكورات والدهانات الحديثة">
+      <img src="logo.png" alt="شعار الرؤية">
       <div class="logo-title">
         <h1>الرؤية للديكورات والدهانات الحديثة</h1>
-        <span>الرياض — حي الياسمين وجميع الأحياء</span>
+        <span>الرياض — حي الياسمين</span>
       </div>
     </a>
     <nav>
       <a href="#paints">قسم الدهانات</a>
       <a href="#decors">قسم الديكورات</a>
       <a href="#completed">أعمالنا المكتملة</a>
-      <a href="#map">موقعنا</a>
     </nav>
     <div class="top-cta">
       <a href="tel:0503061542" class="btn-call">اتصل الآن</a>
-      <a href="https://whatsapp.com" class="btn-wa">واتساب</a>
+      <a href="https://wa.me" class="btn-wa">واتساب</a>
     </div>
   </header>
 
   <section class="hero">
     <h2>الرؤية للديكورات والدهانات الحديثة بالرياض</h2>
-    <p>نحوّل منزلك ومجلسك إلى تحفة معمارية فاخرة بأحدث تقنيات الدهانات الداخلية والخارجية وتكسيات بديل الخشب والحجر والجبس بورد في حي الياسمين وكافة أحياء الرياض.</p>
-    <a href="https://whatsapp.com" class="btn-call" style="padding: 12px 28px; font-size: 1.05rem;">اطلب معاينة وتسعير مجاني</a>
+    <p>ننفذ أحدث الدهانات الداخلية والخارجية وتكسيات بديل الخشب والحجر والجبس بورد في حي الياسمين وكافة أحياء الرياض.</p>
+    <a href="https://wa.me" class="btn-call" style="display:inline-block; margin-top:15px;">اطلب معاينة مجانية</a>
   </section>
 
   <section id="paints" class="section">
-    <div class="section-header">
-      <h2>أعمال الدهانات الحديثة بالرياض</h2>
-      <p>نستخدم أجود أنواع الدهانات المعتمدة لضمان ثبات الألوان وفخامة التشطيب</p>
-    </div>
-
+    <div class="section-header"><h2>أعمال الدهانات الحديثة</h2></div>
     <div class="grid">
       <article class="card">
-        <img src="images/paints/01-interior/1.webp" alt="دهانات داخلية مودرن الرياض حي الياسمين">
+        <img src="2. pics/paints/01-interior/1.webp" alt="دهانات داخلية">
         <div class="card-body">
-          <h3>دهانات داخلية فاخرة بالرياض</h3>
-          <p>تنفيذ جميع أنواع الدهانات الداخلية للفلل والشقق والمجالس في حي الياسمين وشمال الرياض بألوان عصرية هادئة وتشطيب ناعم مقاوم للغسيل.</p>
+          <h3>دهانات داخلية فاخرة</h3>
+          <p>دهانات داخلية عصرية للفلل والمجالس بألوان هادئة وتشطيب مقاوم للغسيل.</p>
           <div class="card-actions">
-            <a href="paints-interior.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="paints-interior.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/paints/02-exterior/1.webp" alt="دهانات خارجية وواجهات فلل الرياض">
+        <img src="2. pics/paints/02-exterior/1.webp" alt="دهانات خارجية">
         <div class="card-body">
-          <h3>دهانات خارجية وواجهات عمائر</h3>
-          <p>دهانات واجهات خارجية وبروفايل ورشات أمريكية مقاومة لحرارة شمس الرياض والرطوبة، تمنح واجهة مبناك فخامة تدوم لسنوات طويلة.</p>
+          <h3>دهانات خارجية وواجهات</h3>
+          <p>بروفايل ورشات خارجية مقاومة لحرارة الشمس والرطوبة.</p>
           <div class="card-actions">
-            <a href="paints-exterior.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="paints-exterior.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/paints/03-decorative/1.webp" alt="دهانات ديكورية وفيلفت واسمنتي الرياض">
+        <img src="2. pics/paints/03-decorative/1.webp" alt="دهانات ديكورية">
         <div class="card-body">
-          <h3>دهانات ديكورية وتأثيرات خاصة</h3>
-          <p>إبداع في تنفيذ الدهانات الديكورية الحديثة مثل التعتيق، الفيلفت، الشمواه، والتأثيرات الإسمنتية الفاخرة التي تضفي لمسة فنية للجدران.</p>
+          <h3>دهانات ديكورية وفيلفت</h3>
+          <p>تعتيق، شمواه، فيلفت، وتأثيرات إسمنتية فاخرة للجدران.</p>
           <div class="card-actions">
-            <a href="paints-decorative.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="paints-decorative.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/paints/04-wood-doors/1.webp" alt="دهانات ابواب واخشاب الرياض">
+        <img src="2. pics/paints/04-wood-doors/1.webp" alt="دهانات أبواب">
         <div class="card-body">
           <h3>دهانات الأبواب والأخشاب</h3>
-          <p>تجديد وطلاء الأبواب الخشبية والدرابزين والأثاث بأجود أنواع الدهانات النارية والسنديان واللاكيه لإعادة رونقها كالجديدة تماماً.</p>
+          <p>طلاء وتجديد الأبواب الخشبية والدرابزين بأجود أنواع الدهانات.</p>
           <div class="card-actions">
-            <a href="paints-wood.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="paints-wood.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
     </div>
   </section>
-  <section id="decors" class="section" style="background: #fff; border-radius: 15px;">
-    <div class="section-header">
-      <h2>أعمال الديكورات العصرية والتشطيب</h2>
-      <p>تصاميم هندسية مبتكرة تجمع بين بديل الخشب والحجر والجبس والإضاءة المخفية</p>
-    </div>
 
+  <section id="decors" class="section">
+    <div class="section-header"><h2>أعمال الديكورات العصرية</h2></div>
     <div class="grid">
       <article class="card">
-        <img src="images/decors/01-wall-decor/1.webp" alt="ديكورات جدارية وبديل الحجر الرياض">
+        <img src="2. pics/decors/01-wall-decor/1.webp" alt="ديكورات جدارية">
         <div class="card-body">
           <h3>ديكورات جدارية وبديل الحجر</h3>
-          <p>تركيب ألواح بديل الحجر (PU Stone)، بديل الرخام، والمرايا المضيئة لخلفيات التلفزيون والمداخل بأعلى دقة في الرياض.</p>
+          <p>تركيب ألواح بديل الحجر، بديل الرخام، والمرايا المضيئة.</p>
           <div class="card-actions">
-            <a href="decors-wall.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="decors-wall.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/decors/02-wood-decor/1.webp" alt="تجاليد وديكورات بديل الخشب الرياض">
+        <img src="2. pics/decors/02-wood-decor/1.webp" alt="بديل الخشب">
         <div class="card-body">
-          <h3>تجاليد وديكورات بديل الخشب</h3>
-          <p>تنفيذ تكسيات بديل الخشب والشيبورد المودرن مع فواصل الستيل الذهبية والأسود المطفي لإضفاء دفء وفخامة استثنائية.</p>
+          <h3>تجاليد بديل الخشب</h3>
+          <p>تكسيات بديل الخشب والشيبورد مع فواصل الستيل الذهبية.</p>
           <div class="card-actions">
-            <a href="decors-wood.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="decors-wood.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/decors/03-gypsum-ceilings/1.webp" alt="جبس بورد واسقف واضاءة مخفية الرياض">
+        <img src="2. pics/decors/03-gypsum-ceilings/1.webp" alt="جبس بورد">
         <div class="card-body">
-          <h3>جبس بورد وأسقف وإضاءة مخفية</h3>
-          <p>تصميم وتنفيذ الأسقف الجبسية الحديثة، مكتبات التلفزيون، وتمديدات الإضاءة الخطية (LED) والماجنتيك تراك باحترافية عالية.</p>
+          <h3>جبس بورد وإضاءة مخفية</h3>
+          <p>تصميم وتنفيذ الأسقف الجبسية الحديثة والإضاءة الخطية.</p>
           <div class="card-actions">
-            <a href="decors-gypsum.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="decors-gypsum.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/decors/04-majlis-halls/1.webp" alt="تشطيب المجالس والصالات وغرف النوم الرياض">
+        <img src="2. pics/decors/04-majlis-halls/1.webp" alt="المجالس والصالات">
         <div class="card-body">
-          <h3>تشطيب المجالس والصالات وغرف النوم</h3>
-          <p>تنفيذ ديكورات متكاملة للمجالس العربية والصالات وغرف النوم بتناسق تام بين الألوان والإضاءة والخامات الفاخرة.</p>
+          <h3>تشطيب المجالس والصالات</h3>
+          <p>ديكورات متكاملة للمجالس والصالات وغرف النوم.</p>
           <div class="card-actions">
-            <a href="decors-majlis.html" class="btn-more">اضغط للمزيد من الصور</a>
-            <a href="https://whatsapp.com" class="btn-card-wa">واتساب</a>
+            <a href="decors-majlis.html" class="btn-more">المزيد من الصور</a>
+            <a href="https://wa.me" class="btn-card-wa">واتساب</a>
           </div>
         </div>
       </article>
@@ -221,74 +164,28 @@
   </section>
 
   <section id="completed" class="section">
-    <div class="section-header">
-      <h2>مشاريعنا المكتملة في الرياض</h2>
-      <p>نماذج من أعمالنا المنفذة على أرض الواقع في حي الياسمين وأحياء الرياض</p>
-    </div>
-
+    <div class="section-header"><h2>مشاريعنا المكتملة</h2></div>
     <div class="grid">
       <article class="card">
-        <img src="images/paints/05-completed/1.webp" alt="معرض مشاريع الدهانات المكتملة الرياض">
+        <img src="2. pics/paints/05-completed/1.webp" alt="دهانات مكتملة">
         <div class="card-body">
           <h3>معرض مشاريع الدهانات المكتملة</h3>
-          <p>شاهد جودة التسليم النهائي لمشاريع الفلل والمجالس بعد اكتمال أعمال الدهان والتنظيف.</p>
-          <div class="card-actions">
-            <a href="completed-paints.html" class="btn-more">استعرض المعرض الكامل</a>
-          </div>
+          <div class="card-actions"><a href="completed-paints.html" class="btn-more">استعرض المعرض</a></div>
         </div>
       </article>
-
       <article class="card">
-        <img src="images/decors/07-completed-decor/1.webp" alt="معرض مشاريع الديكورات المكتملة الرياض">
+        <img src="2. pics/decors/07-completed-decor/1.webp" alt="ديكورات مكتملة">
         <div class="card-body">
           <h3>معرض مشاريع الديكورات المكتملة</h3>
-          <p>لقطات حية لتسليم مشاريع الديكور والتشطيب الكامل بأعلى معايير الدقة والفخامة.</p>
-          <div class="card-actions">
-            <a href="completed-decors.html" class="btn-more">استعرض المعرض الكامل</a>
-          </div>
+          <div class="card-actions"><a href="completed-decors.html" class="btn-more">استعرض المعرض</a></div>
         </div>
       </article>
     </div>
   </section>
 
-  <section id="map" class="section" style="padding-top: 10px;">
-    <div class="section-header">
-      <h2>موقعنا ونطاق الخدمة في الرياض</h2>
-      <p>المقر الرئيسي: الرياض — حي الياسمين (ونخدم جميع أحياء شمال وشرق وغرب الرياض)</p>
-    </div>
-
-    <div style="background: #fff; padding: 15px; border-radius: 14px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); border-top: 4px solid var(--gold);">
-      <iframe 
-        src="https://google.com" 
-        width="100%" 
-        height="340" 
-        style="border:0; border-radius: 10px;" 
-        allowfullscreen="" 
-        loading="lazy" 
-        title="خريطة موقع الرؤية للديكورات والدهانات في حي الياسمين بالرياض">
-      </iframe>
-
-      <div style="text-align: center; margin-top: 18px;">
-        <a href="https://google.com" target="_blank" class="btn-call" style="padding: 11px 25px; display: inline-block;">
-          📍 افتح الموقع في خرائط جوجل (Google Maps)
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer id="contact">
+  <footer>
     <h3>الرؤية للديكورات والدهانات الحديثة</h3>
-    <p>المقر الرئيسي: المملكة العربية السعودية — الرياض — حي الياسمين (نخدم جميع أحياء الرياض)</p>
-    <p>للتواصل والاستفسار والمعاينة المجانية: <strong style="color: #fff;">0503061542</strong></p>
-    <div class="copyright">
-      © 2026 جميع الحقوق محفوظة لمؤسسة الرؤية للديكورات والدهانات الحديثة
-    </div>
+    <p>الرياض — حي الياسمين | للتواصل: 0503061542</p>
   </footer>
-
-  <div class="floating-btns">
-    <a href="https://whatsapp.com" style="background: var(--whatsapp);">واتساب مباشر</a>
-    <a href="tel:0503061542" style="background: var(--gold);">اتصال 0503061542</a>
-  </div>
-
 </body>
 </html>
